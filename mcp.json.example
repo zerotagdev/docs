@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "zerotag": {
+      "url": "https://api.zerotag.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:ZEROTAG_API_KEY}"
+      }
+    }
+  }
+}
